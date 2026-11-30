@@ -46,7 +46,7 @@ export function MarketingFooter() {
           <p className="mt-2 max-w-xs text-[14px] leading-relaxed text-muted">A conversion counts only when it matches a click.</p>
         </div>
         <FooterColumn title="Path" links={NAV.map((item) => [item.label, item.href])} />
-        <FooterColumn title="Account" links={[["Sign in", "/login"], ["Redirect specification", "/click-tracker"], ["Terms", "/terms"], ["Privacy", "/privacy"], ["marketing@clickora.live", "mailto:marketing@clickora.live"]]} />
+        <FooterColumn title="Account" links={[["Sign in", "/login"], ["Documentation", "/docs"], ["Redirect specification", "/click-tracker"], ["Terms", "/terms"], ["Privacy", "/privacy"], ["marketing@clickora.live", "mailto:marketing@clickora.live"]]} />
       </div>
       <p className="mx-auto flex max-w-[1080px] flex-wrap justify-between gap-2 px-5 pb-8 text-[12px] text-faint">
         <span>© {new Date().getFullYear()} Clickora. clickora.live</span>

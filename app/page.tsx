@@ -52,6 +52,12 @@ export default async function Home() {
             <figure>
               <img src="/photos/clock.jpg" alt="An hourglass on stones, sand still moving from one bulb to the other." className="aspect-square w-full rounded-3xl object-cover" />
               <figcaption className="mt-2 text-[12px] text-faint">Photograph, Unsplash License. The attribution window is a span of time. A postback after it does not match.</figcaption>
+              <svg viewBox="0 0 280 72" className="mt-4 h-auto w-full" role="img" aria-label="A click and a postback either meet, or the postback is left unmatched.">
+                <rect width="120" height="64" rx="32" fill="#0b7a6a" />
+                <text x="60" y="38" textAnchor="middle" fill="#eef8f5" fontFamily="Outfit, sans-serif" fontSize="16">click</text>
+                <rect x="160" width="120" height="64" rx="32" fill="none" stroke="#0b7a6a" strokeWidth="2" />
+                <text x="220" y="38" textAnchor="middle" fill="#043f37" fontFamily="Outfit, sans-serif" fontSize="16">postback</text>
+              </svg>
             </figure>
           </li>
 

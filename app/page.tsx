@@ -43,12 +43,16 @@ export default async function Home() {
             </ul>
           </li>
 
-          <li id="claim" className="grid gap-6 border-t border-brand/30 py-12 lg:grid-cols-[4rem_1fr]">
+          <li id="claim" className="grid gap-6 border-t border-brand/30 py-12 lg:grid-cols-[4rem_1fr_0.8fr]">
             <span className="grid size-10 place-items-center rounded-full bg-brand text-[14px] font-medium text-white">2</span>
             <div>
               <h2 className="text-[1.8rem] font-medium leading-tight">The advertiser calls back with that click id.</h2>
               <p className="mt-3 max-w-3xl text-[15.5px] leading-relaxed text-muted">Each advertiser has a private postback. GET or POST. click_id, txid, goal, payout, revenue, status. Clickora finds the click, attaches the conversion to that offer and affiliate, and applies the goal’s amounts when a goal is named. The call is logged. If the affiliate set a postback, it fires after a counted conversion. A postback outside the click’s attribution window does not match.</p>
             </div>
+            <figure>
+              <img src="/photos/clock.jpg" alt="An hourglass on stones, sand still moving from one bulb to the other." className="aspect-square w-full rounded-3xl object-cover" />
+              <figcaption className="mt-2 text-[12px] text-faint">Photograph, Unsplash License. The attribution window is a span of time. A postback after it does not match.</figcaption>
+            </figure>
           </li>
 
           <li id="matched" className="grid gap-6 border-t border-brand/30 py-12 lg:grid-cols-[4rem_1fr]">

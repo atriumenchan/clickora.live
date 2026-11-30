@@ -61,6 +61,24 @@ export default async function Home() {
             </figure>
           </li>
 
+          <li className="border-t border-brand/30 py-12" aria-label="Illustrative match">
+            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-brand">Matched · illustrative · not live traffic</p>
+            <dl className="mt-4 grid gap-3 sm:grid-cols-3">
+              {[
+                ["Clicks", "1", "The click beside the postback."],
+                ["Approved conversions", "1", "A claim that found its click."],
+                ["Profit", "revenue − payout", "Rejected rows stay at zero."],
+              ].map(([label, value, note]) => (
+                <div key={label} className="rounded-3xl bg-white px-5 py-5">
+                  <dt className="text-[12px] text-faint">{label}</dt>
+                  <dd className="mt-2 text-[1.6rem] font-medium leading-none">{value}</dd>
+                  <dd className="mt-2 text-[13px] text-muted">{note}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-3 max-w-2xl text-[13px] text-muted">The signed-in match uses these three fields from the database. This row is the shape, not a customer count.</p>
+          </li>
+
           <li id="matched" className="grid gap-6 border-t border-brand/30 py-12 lg:grid-cols-[4rem_1fr]">
             <span className="grid size-10 place-items-center rounded-full bg-brand text-[14px] font-medium text-white">3</span>
             <div>

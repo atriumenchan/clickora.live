@@ -1,14 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const fonts = "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap";
+const fonts = "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap";
 
 export const metadata: Metadata = {
   title: { default: "Clickora", template: "%s · Clickora" },
-  description: "Clickora is a click, conversion and payout tracker for affiliate campaigns.",
+  description: "Clickora is conversion intelligence: a conversion counts only when it matches a click.",
 };
 
-export const viewport: Viewport = { themeColor: "#0b1222" };
+export const viewport: Viewport = { themeColor: "#eef6f4" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

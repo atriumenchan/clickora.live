@@ -1,9 +1,9 @@
 export function Logo({ size = 26 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="8" fill="var(--brand)" />
-      <path d="M9 22.5 15.2 9.5h1.6L23 22.5" fill="none" stroke="white" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="16" cy="18.2" r="2.1" fill="#8fa2ff" />
+      <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" strokeWidth="1.6" />
+      <circle cx="16" cy="16" r="4" fill="currentColor" />
+      <path d="M16 4v5M16 23v5M4 16h5M23 16h5" stroke="currentColor" strokeWidth="1.6" />
     </svg>
   );
 }

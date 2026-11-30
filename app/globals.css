@@ -2,51 +2,51 @@
 
 /* Clickora design tokens. Every page, public and signed-in, reads from these. */
 :root {
-  --canvas: #f5f7fb;
+  --canvas: #eef6f4;
   --page: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f2f5fa;
-  --surface-3: #e9eef6;
-  --border: #e3e8f0;
-  --border-strong: #cfd7e4;
-  --text: #0e1726;
-  --text-muted: #4f5d75;
-  --text-faint: #8592a8;
+  --surface-2: #e3f1ed;
+  --surface-3: #d3e7e1;
+  --border: #c5ddd6;
+  --border-strong: #7eaea2;
+  --text: #10211c;
+  --text-muted: #3e5c54;
+  --text-faint: #7b978f;
 
-  --brand: #3554e8;
-  --brand-hover: #2a45cc;
-  --brand-soft: #8fa2ff;
-  --brand-dim: rgba(53, 84, 232, 0.1);
-  --brand-ink: #1c2c8c;
+  --brand: #0b7a6a;
+  --brand-hover: #086356;
+  --brand-soft: #b7ebe0;
+  --brand-dim: rgba(11, 122, 106, 0.12);
+  --brand-ink: #043f37;
 
-  --success: #0f8a5f;
-  --success-dim: rgba(15, 138, 95, 0.11);
-  --warning: #b26a00;
-  --warning-dim: rgba(214, 135, 0, 0.13);
-  --danger: #cc3a3a;
-  --danger-dim: rgba(204, 58, 58, 0.1);
-  --info: #0b7fab;
-  --info-dim: rgba(11, 127, 171, 0.1);
+  --success: #0b7a6a;
+  --success-dim: rgba(11, 122, 106, 0.12);
+  --warning: #9a6412;
+  --warning-dim: rgba(154, 100, 18, 0.12);
+  --danger: #a33b32;
+  --danger-dim: rgba(163, 59, 50, 0.1);
+  --info: #1d5c6e;
+  --info-dim: rgba(11, 122, 106, 0.08);
 
-  --night: #0b1222;
-  --night-2: #121b31;
-  --night-3: #1b2642;
-  --night-border: rgba(255, 255, 255, 0.08);
-  --night-text: #e8ecf6;
-  --night-muted: #93a0bb;
+  --night: #10211c;
+  --night-2: #18332c;
+  --night-3: #23463d;
+  --night-border: rgba(255, 255, 255, 0.12);
+  --night-text: #eef8f5;
+  --night-muted: #b7d4cb;
 
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --shadow-card: 0 1px 2px rgba(14, 23, 38, 0.04), 0 1px 1px rgba(14, 23, 38, 0.02);
-  --shadow-pop: 0 12px 32px -12px rgba(14, 23, 38, 0.22), 0 2px 6px rgba(14, 23, 38, 0.06);
-  --shadow-cta: 0 6px 16px -6px rgba(53, 84, 232, 0.45);
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --shadow-card: none;
+  --shadow-pop: 0 16px 40px -20px rgba(16, 33, 28, 0.35);
+  --shadow-cta: none;
 }
 
 @theme inline {
-  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", monospace;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
   --color-canvas: var(--canvas);
   --color-page: var(--page);
@@ -151,7 +151,7 @@ a { transition: color 120ms ease; }
 .surface-card table thead th:first-child { border-top-left-radius: calc(var(--radius-md) - 1px); }
 .surface-card table thead th:last-child { border-top-right-radius: calc(var(--radius-md) - 1px); }
 .surface-card table tbody tr { transition: background-color 100ms ease; }
-.surface-card table tbody tr:hover { background: #f8faff; }
+.surface-card table tbody tr:hover { background: #eef8f5; }
 .surface-card table tbody tr:first-child td { border-top: 0; }
 .surface-card table td a { font-weight: 500; }
 

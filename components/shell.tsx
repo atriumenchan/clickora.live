@@ -46,37 +46,33 @@ export function Shell({ user, groups, children, role = "Admin", action }: {
   }, [open]);
   const crumbs = crumbsFor(pathname, groups);
   return (
-    <div className="min-h-screen lg:grid lg:grid-cols-[248px_1fr]">
-      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-sm focus:bg-surface focus:px-3 focus:py-2">Skip to content</a>
-      {open ? <button aria-label="Close menu" className="fixed inset-0 z-30 bg-night/50 backdrop-blur-[2px] lg:hidden" onClick={() => setOpen(false)} /> : null}
+    <div className="min-h-screen lg:grid lg:grid-cols-[230px_1fr]">
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-full focus:bg-surface focus:px-3 focus:py-2">Skip to content</a>
+      {open ? <button aria-label="Close menu" className="fixed inset-0 z-30 bg-night/30 lg:hidden" onClick={() => setOpen(false)} /> : null}
       <aside
-        className={`no-print fixed inset-y-0 left-0 z-40 flex w-[248px] flex-col bg-night text-night-text transition-transform duration-200 lg:sticky lg:top-0 lg:h-screen lg:translate-x-0 ${open ? "translate-x-0" : "-translate-x-full"}`}
+        className={`no-print fixed inset-y-0 left-0 z-40 flex w-[230px] flex-col bg-night text-night-text transition-transform duration-200 lg:sticky lg:top-0 lg:h-screen lg:translate-x-0 ${open ? "translate-x-0" : "-translate-x-full"}`}
         aria-label="Main navigation"
       >
-        <div className="flex h-16 items-center justify-between gap-3 border-b border-night-border px-5">
-          <Link href={groups[0]?.items[0]?.href || "/"} className="flex items-center gap-2.5">
-            <Logo />
-            <span className="text-[15px] font-semibold tracking-tight">Clickora</span>
+        <div className="flex h-16 items-center justify-between gap-2 px-4">
+          <Link href={groups[0]?.items[0]?.href || "/"} className="flex items-center gap-2">
+            <Logo size={20} />
+            <span className="text-[16px] font-medium tracking-tight">Clickora</span>
           </Link>
-          <span className="rounded-[5px] bg-night-3 px-1.5 py-0.5 text-[10.5px] font-medium text-night-muted">{role}</span>
+          <span className="rounded-full bg-brand px-2 py-0.5 text-[10px] text-white">{role}</span>
         </div>
         <nav className="flex-1 space-y-5 overflow-y-auto px-3 py-4">
           {groups.map((group) => (
             <div key={group.label}>
-              <p className="mb-1.5 px-2.5 text-[10.5px] font-semibold uppercase tracking-[0.1em] text-night-muted/80">{group.label}</p>
+              <p className="mb-1 px-3 pt-2 text-[10px] uppercase tracking-[0.14em] text-night-muted">{group.label}</p>
               <div className="space-y-0.5">
                 {group.items.map((item) => <SideLink key={item.href} item={item} active={isActive(pathname, item.href)} />)}
               </div>
             </div>
           ))}
         </nav>
-        <div className="border-t border-night-border px-3 py-3">
-          <SideLink item={{ href: "/privacy", label: "Privacy policy", icon: "lock" }} active={pathname === "/privacy"} />
+        <div className="px-3 py-3">
           <form action="/api/logout" method="post">
-            <button className="flex w-full items-center gap-2.5 rounded-sm px-2.5 py-2 text-left text-[13.5px] text-night-muted transition hover:bg-night-3 hover:text-night-text">
-              <Icon name="logout" size={17} />
-              Sign out
-            </button>
+            <button className="w-full rounded-full px-3 py-2 text-left text-[13px] text-night-muted hover:bg-night-2 hover:text-night-text">Sign out</button>
           </form>
         </div>
       </aside>
@@ -125,13 +121,11 @@ function SideLink({ item, active }: { item: NavItem; active: boolean }) {
       prefetch
       aria-current={active ? "page" : undefined}
       onClick={() => !active && setPending(true)}
-      className={`group flex items-center gap-2.5 rounded-sm px-2.5 py-2 text-[13.5px] transition ${
-        active ? "bg-night-3 font-medium text-white" : pending ? "bg-night-2 text-white" : "text-night-muted hover:bg-night-2 hover:text-night-text"
+      className={`group flex items-center gap-2 rounded-full px-3 py-1.5 text-[13.5px] transition ${
+        active ? "bg-brand font-medium text-white" : pending ? "bg-night-2 text-white" : "text-night-muted hover:bg-night-2 hover:text-night-text"
       }`}
     >
-      {item.icon ? <Icon name={item.icon} size={17} className={active ? "text-brand-soft" : "text-night-muted group-hover:text-night-text"} /> : null}
       <span className="truncate">{item.label}</span>
-      {active ? <span className="ml-auto h-4 w-0.5 rounded-full bg-brand-soft" /> : null}
     </Link>
   );
 }

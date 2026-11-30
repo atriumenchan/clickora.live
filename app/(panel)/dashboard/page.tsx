@@ -8,7 +8,7 @@ import { MoneyChart, ShareBar, TrafficChart } from "@/components/charts";
 import { CopyButton } from "@/components/copy-button";
 import { Icon } from "@/components/icons";
 
-export const metadata = { title: "Dashboard" };
+export const metadata = { title: "Matched" };
 
 const RANGES = [7, 14, 30] as const;
 
@@ -38,8 +38,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   return (
     <div>
       <PageHeader
-        title="Dashboard"
-        description={`Live totals for ${data.from} to ${data.to}, IST. Fraud and blocked clicks are left out of the totals.`}
+        title="Matched"
+        description={`${data.from} to ${data.to}, IST. Conversions here are the ones that found their click and were approved. Flagged clicks stay out.`}
         action={
           <>
             <Tabs className="" items={RANGES.map((value) => ({ href: `/dashboard?range=${value}`, label: `${value} days`, active: value === days }))} />
